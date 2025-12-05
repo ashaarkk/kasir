@@ -11,7 +11,7 @@ use App\Models\Produk;
 class DetilTransaksi extends Model
 {
     use HasFactory;
-    protected $fillabel = ['transaksi_id', 'produk_id', 'jumlah'];
+    protected $fillable = ['transaksi_id', 'produk_id', 'jumlah'];
 
     public function transaksi()
     {

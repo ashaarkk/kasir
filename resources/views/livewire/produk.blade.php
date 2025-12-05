@@ -9,7 +9,7 @@
         </button>
         <button wire:click="pilihMenu('tambah')"
             class="btn {{ $pilihanMenu=='lihat' ? 'btn-primary' : 'btn-outline-primary' }}">
-            Semua Produk 
+            Tambah Produk 
         </button>
         <button wire:loading class="btn btn-info">
             Loading ... 

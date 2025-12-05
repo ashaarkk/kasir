@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('transaksis', function (Blueprint $table) {
             $table->id();
             $table->string('kode');
-            $table->string('total');
+            $table->integer('total');
             $table->string('status')->default('pending');
             $table->timestamps();
         });

@@ -26,7 +26,7 @@ class User extends Component
     {
         $this->validate([
             'nama' => 'required',
-            'email' => ['required', 'email','unique:users,email' .$this->penggunaTerpilih->id],
+            'email' => ['required', 'email', 'unique:users,email,' . $this->penggunaTerpilih->id],
             'peran' => 'required',
             'password' => 'required',
             ],[

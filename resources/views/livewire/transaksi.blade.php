@@ -16,7 +16,7 @@
 <div class="card border-primary">
 <div class="card-body">
 <h4 class="card-title">No Invoice : {{ $transaksiAktif->kode }}</h4>
-<input type="text" class="form-control" placeholder="No Invoice" wire:model.live='kode'>
+<input type="text" class="form-control" placeholder="Masukkan Kode Barang" wire:model.live='kode' wire:change='updateKode'>
 <table class="table table-bordered">
 <thead>
 <tr>
@@ -75,7 +75,7 @@
                 <span>Rp. </span>
                 <span>{{ number_format($kembalian, 2, '.', '.') }}</span>
             </div>
-                        </div>
+        </div>
 </div>
 @if($bayar)
 @if ($kembalian < 0)
